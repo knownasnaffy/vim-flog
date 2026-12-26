@@ -16,7 +16,7 @@ Flog is a blazingly fast, stunningly beautiful, exceptionally powerful Git branc
 - Commit-based marks and jump history
 - Ability to expand/collapse commit body
 - Intelligently restore cursor position between updates
-- [Fugitive](https://github.com/tpope/vim-fugitive) integration
+- [Fugitive](https://github.com/tpope/vim-fugitive) or [mini.git](https://github.com/nvim-mini/mini.git) (Neovim only) integration
 - Functions for integrating with your Git workflow and plugins
 - Extended graph symbol support (currently only in [Kitty](https://github.com/kovidgoyal/kitty))
 - Dynamic branch highlighting (Neovim only)
@@ -32,7 +32,7 @@ Plug 'tpope/vim-fugitive'
 Plug 'rbong/vim-flog'
 ```
 
-For lazy.nvim users:
+For lazy.nvim users (with Fugitive, or replace `"tpope/vim-fugitive"` with `"nvim-mini/mini.git"` for Neovim):
 
 ```lua
 {
@@ -41,6 +41,8 @@ For lazy.nvim users:
   cmd = { "Flog", "Flogsplit", "Floggit" },
   dependencies = {
     "tpope/vim-fugitive",
+    -- or
+    "nvim-mini/mini.git",
   },
 },
 ```
@@ -52,7 +54,7 @@ In Vim, [LuaJIT 2.1](https://luajit.org/download.html) must be installed.
 
 - You can open the commit graph with `:Flog` or `:Flogsplit`.
 - Use `<Tab>` completion or `:help :Flog` to see available arguments.
-- Open commits with [Fugitive](https://github.com/tpope/vim-fugitive) using `<CR>`.
+- Open commits with [Fugitive](https://github.com/tpope/vim-fugitive) or [mini.git](https://github.com/nvim-mini/mini.git) using `<CR>`.
 - Jump between commits with `<C-N>` and `<C-P>`.
 - Toggle viewing all branches with `a`.
 - See more mappings with `g?`.
@@ -74,5 +76,6 @@ See [examples](EXAMPLES.md) for details.
 - [Issue tracker](https://github.com/rbong/vim-flog/issues)
 - [Discussions board](https://github.com/rbong/vim-flog/discussions)
 - [Fugitive repo](https://github.com/tpope/vim-fugitive)
+- [mini.git repo](https://github.com/nvim-mini/mini.git)
 - Run `git log --help` in a terminal for help with `git log`.
 - Run `:help flog` in Vim to see the full documentation.
